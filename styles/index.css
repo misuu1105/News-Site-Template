@@ -1,0 +1,125 @@
+body, html, p {
+    margin: 0;
+    padding: 0;
+}
+
+.header-container {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.header-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); /* moves the element to the left with 50% of its own witdth */ 
+    font-size: 24px;
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
+
+.menu-button {
+    background: none;
+	color: black;
+	border: none;
+	cursor: pointer;
+    font-size: 35px;
+    padding: 0;
+}
+
+.register-button {
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 10px 20px; 
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sign-in-button {
+    background: none;
+    border: none;
+    padding: 10px 20px; 
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.menu-bar-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 35px;
+    border: solid;
+    border-width: 1px;
+    border-right: none;
+    border-left: none;
+    border-color: #c9c3c38e;
+}
+
+.menu-bar-item {
+    padding: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu-bar-item:visited {
+    color: black;
+}
+
+.menu-bar-item:hover {
+    background-color: #c9c3c38e;
+}
+
+.news-category-name {
+    margin-top: 5px;
+    position: absolute;
+    left: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.main-news-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.main-news-item {
+    width: 400px;
+    word-wrap: break-word;    /* Ensure text wraps correctly within the div */
+    margin: 25px;
+}
+
+.main-news-image {
+    margin-bottom: 10px;
+    max-width: 100%;
+    max-height: 350px;
+}
+
+.sports-news-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 80px;
+    border-top: 2px solid black; /* thickness | style | color */
+}
+
+.sports-news-item {
+    width: 400px;
+    word-wrap: break-word;  
+    margin: 25px;
+}
+
+.sports-news-image {
+    margin-bottom: 10px;
+    max-width: 100%;
+    max-height: 350px;
+}

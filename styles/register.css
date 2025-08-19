@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+    font-weight: bold;
+    margin: 5% auto 30px; /* top | left and right | bottom */
+}
+
+.welcome-message p {
+    font-size: 18px;
+    margin-left: 20px;
+    line-height: 1.5;
+}
+
+.container-with-message {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Two columns: one for labels, one for inputs */
+    gap: 15px; /* Space between rows and columns */
+    justify-content: center; /* Centers the entire grid horizontally */
+    align-items: center; /* Centers the content of each cell vertically */
+    padding: 75px;
+    max-width: 700px;
+    margin: 35px auto; 
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 1);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 75px;
+    width: 60%;
+    margin: auto  5%; 
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 1)
+}
+
+.text-box input {
+    width: 95%; /* Full width within the grid cell */
+    height: 40px;
+    padding: 10px;
+    margin: 10px;
+    background-color: lightgray;
+    border: none;
+    border-radius: 7px;
+    color: black;
+    font-size: 16px;
+    caret-color: darkgrey;
+}
+
+/* 
+.container .label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    text-align: right;
+    padding-right: 10px; /* Adds space between the label and the input 
+*/
+
+.text-box input::placeholder {
+    color: darkgray;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .text-boxes {
+        margin-top: 20px;
+        max-width: 100%;
+    }
+}
+
